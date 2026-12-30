@@ -61,3 +61,7 @@ Large language models (Claude Opus, Gemini, and GPT/Codex) were used in proof se
 [7] C. Hong. Unimodality of domination polynomials of forests with upper domination gap at most four. https://github.com/ARTHONG1/domination-polynomial-verification (2026).
 
 [8] S. Heilman (contributor). Domination polynomials: finite counterexamples and eventual tree unimodality. [hexagon:2612.00651v1](https://hexagonmath.org/2612.00651v1) (2026).
+
+## Contact
+
+If you build on these results, please cite this release and let us know: https://thebenchmarque.com/karma-research#krForm
