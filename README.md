@@ -8,7 +8,7 @@ KARMA082@proton.me
 
 ## Context
 
-Alikhani and Peng [1] conjectured that the domination polynomial of every graph is unimodal. Counterexamples have been reported, among them bipartite graphs [5,6]. For trees, Beaton and Schoonhoven [2, Corollary 17] proved unimodality for g≤2, Hong [7] for all forests with g≤4, and Schaller [3] for g≤8. Heilman's unrefereed report [8] describes a proof for all trees with at least N0 vertices, where N0 is a computable constant far beyond the reach of enumeration. The bound proved here is explicit for every g and does not use that report.
+Alikhani and Peng [1] conjectured that the domination polynomial of every graph is unimodal. Counterexamples have been reported, among them bipartite graphs [5,6]. For trees, Beaton and Schoonhoven [2, Corollary 17] proved unimodality for g≤2, Hong [7] for all forests with g≤4, and Schaller [3] for g≤8. Heilman's unrefereed report [8] describes a proof for all trees with at least N0 vertices, where N0 is a computable constant far beyond the reach of enumeration. The bound proved here is explicit for every g.
 
 After rounding down, the new bound is smaller than Schaller's at g=9 and at every g≥12. The two agree at g=11 (115), and at g=10 Schaller's bound 94 is the better one.
 
