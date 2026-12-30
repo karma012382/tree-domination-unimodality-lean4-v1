@@ -178,9 +178,7 @@ def manifest():
             raise ValueError('duplicate manifest entry')
         listed[path] = digest
     actual = {p.relative_to(ROOT).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
-              for p in ROOT.rglob('*') if p.is_file()
-              and not p.relative_to(ROOT).as_posix().startswith('.git/')
-              and p.relative_to(ROOT).as_posix() not in {'.gitattributes', 'SHA256SUMS.txt'}}
+              for p in ROOT.rglob('*') if p.is_file() and p != ROOT.joinpath('SHA256SUMS.txt')}
     if actual != listed:
         raise ValueError('manifest mismatch')
     print('SHA256 checked', len(actual))

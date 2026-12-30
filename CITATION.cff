@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite Kangsu Kim (KΛRMA Research), ORCID 0009-0003-3133-8151."
 title: "Domination polynomials of trees: gap nine and a new order bound"
 type: software
-version: "1.0.0"
+version: "1.0.1"
 license: MIT
 authors:
   - given-names: Kangsu
@@ -10,7 +10,7 @@ authors:
     affiliation: "KΛRMA Research"
     orcid: "https://orcid.org/0009-0003-3133-8151"
     email: "KARMA082@proton.me"
-date-released: 2026-12-27
+date-released: 2026-12-30
 abstract: >-
   Every tree of domination gap nine has a unimodal domination polynomial; this is the first gap left open by Schaller [3]. For every gap g, a tree of order n with a nonunimodal domination polynomial satisfies n ≤ min(g² − g/2, 63g²/64). The bound is an explicit combination of Schaller's structural inequalities and holds for all gaps at once. For gap nine, Lean checks integer certificates for all 460 parameter triples at orders 40 through 77, and the enumerations of Schaller [3] and Imanov [4] cover the smaller orders.
 repository-code: "https://github.com/karma012382/tree-domination-unimodality-lean4-v1"

@@ -4,7 +4,8 @@ Every tree of domination gap nine has a unimodal domination polynomial; this is 
 
 Kangsu Kim (KΛRMA Research)  
 ORCID 0009-0003-3133-8151  
-KARMA082@proton.me
+KARMA082@proton.me  
+Version 1.0.1 · 2026-12-30 · MIT
 
 ## Context
 
@@ -12,11 +13,11 @@ Alikhani and Peng [1] conjectured that the domination polynomial of every graph 
 
 After rounding down, the new bound is smaller than Schaller's at g=9 and at every g≥12. The two agree at g=11 (115), and at g=10 Schaller's bound 94 is the better one.
 
-Imanov [4] enumerated all 205,683,441,527,953 trees with at most 39 vertices and reports that all of them have unimodal domination polynomials. We use this for orders 29 through 39. The general bound is a paper proof independent of enumeration. The finite windows at gaps ten and above remain open here.
+Imanov [4] enumerated all 205,683,441,527,953 trees with at most 39 vertices and reports that all of them have unimodal domination polynomials. We use this for orders 29 through 39. The general bound is a paper proof that uses no enumeration. The finite windows at gaps ten and above remain open here.
 
 ## Results and files
 
-The paper proof combines rows (14) through (20) and (28) of [3]. Schaller's reduction supplies the link between trees and the integer systems. Theorem 1 gives an order bound of 76 at gap nine. Theorem 2 keeps order 77 to be independent of Theorem 1.
+The paper proof combines rows (14) through (20) and (28) of [3]. Schaller's reduction supplies the link between trees and the integer systems. Theorem 1 gives an order bound of 76 at gap nine. Theorem 2 keeps order 77 so it does not depend on Theorem 1.
 
 | Source under lean/TreeGap/ | Scope |
 |---|---|
